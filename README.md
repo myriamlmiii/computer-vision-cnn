@@ -1,5 +1,9 @@
 # Computer Vision – CNN on CIFAR-10
 
+**[Run the interactive demo ↗](https://myriamlmiii.github.io/myriamlmiii/#cnn)** · [Experiment index](https://github.com/myriamlmiii/myriamlmiii/blob/main/PROJECTS.md)
+
+How far does validation accuracy carry over to the test set? Compare the baseline validation milestones and the tuned model’s two splits. The count estimate applies a rounded percentage to a hypothetical batch. No new images are classified.
+
 Convolutional Neural Networks (CNNs) applied to the **CIFAR-10 dataset** using **TensorFlow/Keras**.  
 This project explores baseline CNNs, data augmentation, hyperparameter tuning, and evaluation with accuracy, F1-score, and confusion matrix.
 
