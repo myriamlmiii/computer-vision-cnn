@@ -37,7 +37,7 @@ This project explores baseline CNNs, data augmentation, hyperparameter tuning, a
 - Strong predictions in **airplane, automobile, truck**.  
 - Frequent confusion in **animals with visual similarity** (cats vs dogs, deer vs horse).  
 
-📊 See [`examples/`](./examples) for full plots and confusion matrix.  
+See the [training curves in the notebook](./cnn_cifar10.ipynb) and the [experiment report](./Computer%20vision%20application%20report.pdf).  
 
 ---
 
@@ -52,21 +52,17 @@ This project explores baseline CNNs, data augmentation, hyperparameter tuning, a
 
 ---
 
-## ▶️ Quickstart
+## Open the notebook
+
 ```bash
-# 1) Clone the repo
-git clone https://github.com/myriamlmiii/computer-vision-cnn-cifar10.git
-cd computer-vision-cnn-cifar10
-
-# 2) Create a virtual environment
+git clone https://github.com/myriamlmiii/computer-vision-cnn.git
+cd computer-vision-cnn
 python -m venv .venv
-# Windows
-.venv\Scripts\activate
-# macOS/Linux
-source .venv/bin/activate
+```
 
-# 3) Install dependencies
-pip install -r requirements.txt
+Activate the environment with `source .venv/bin/activate` on macOS or Linux, or `.\.venv\Scripts\Activate.ps1` in Windows PowerShell.
 
-# 4) Run the notebook
+```bash
+python -m pip install -r requirements
 jupyter notebook cnn_cifar10.ipynb
+```
